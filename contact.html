@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="page.contact.title">Контакты — Dysmas Ehitus OÜ</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo logo--text" href="index.html">Dysmas Ehitus OÜ</a>
+      <nav class="site-nav" aria-label="Главная навигация">
+        <a href="index.html" data-i18n="nav.home">Главная</a>
+        <a href="about.html" data-i18n="nav.about">О нас</a>
+        <a href="services.html" data-i18n="nav.services">Услуги</a>
+        <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+        <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+      </nav>
+      <div class="lang-switch" role="tablist" aria-label="Выбор языка">
+        <button data-lang="et">EST</button>
+        <button data-lang="ru" class="active">RUS</button>
+        <button data-lang="en">ENG</button>
+      </div>
+      <button class="nav-toggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1 data-i18n="page.contact.title">Контакты</h1>
+        <p data-i18n="page.contact.lead">Свяжитесь с нами для оценки проекта и консультации.</p>
+      </div>
+    </section>
+
+    <section class="contact container">
+      <div class="grid contact-grid">
+        <div>
+          <h2 data-i18n="contact.info.h2">Контактная информация</h2>
+          <p data-i18n="contact.info.address">Адрес: Mahtra 2-15 Tallinn, 13811</p>
+          <p><span data-i18n="contact.info.phone">Martin:</span> <a href="tel:+37255908490">55908490</a></p>
+          <p><span data-i18n="contact.info.email">Email:</span> <a href="mailto:dismasehitus@gmail.com">dismasehitus@gmail.com</a></p>
+
+          <h3 data-i18n="contact.hours.h3">Часы работы</h3>
+          <p data-i18n="contact.hours.schedule">Пн-Пт: 08:00 — 18:00</p>
+        </div>
+
+        <div>
+          <h2 data-i18n="contact.form.h2">Форм�� обратной связи</h2>
+          <form id="contactForm" action="" method="post" class="contact-form">
+            <label>
+              <span data-i18n="contact.form.label.name">Ваше имя</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span data-i18n="contact.form.label.phone">Телефон</span>
+              <input type="tel" name="phone" required>
+            </label>
+            <label>
+              <span data-i18n="contact.form.label.email">Email</span>
+              <input type="email" name="email">
+            </label>
+            <label>
+              <span data-i18n="contact.form.label.message">Сообщение</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn primary" data-i18n="contact.form.submit">Отправить</button>
+            <p class="form-note" data-i18n="contact.form.note">Форма локальная — для отправки настройте серверную обработку или используйте внешний сервис.</p>
+          </form>
+        </div>
+      </div>
+
+      <div class="map">
+        <iframe loading="lazy" src="https://www.google.com/maps?q=Mahtra+2-15+Tallinn+13811&output=embed" aria-label="Карта с адресом" frameborder="0"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contacts">
+        <h3 data-i18n="footer.company">Dysmas Ehitus OÜ</h3>
+        <p data-i18n="footer.address">Адрес: Mahtra 2-15 Tallinn, 13811</p>
+        <p><span data-i18n="footer.phone">Martin:</span> <a href="tel:+37255908490">55908490</a></p>
+        <p><span data-i18n="footer.email">Email:</span> <a href="mailto:dismasehitus@gmail.com">dismasehitus@gmail.com</a></p>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html" data-i18n="nav.home">Главная</a>
+        <a href="about.html" data-i18n="nav.about">О нас</a>
+        <a href="services.html" data-i18n="nav.services">Услуги</a>
+        <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year-5"></span> Dysmas Ehitus OÜ</div>
+  </footer>
+</body>
+</html>

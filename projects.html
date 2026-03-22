@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="page.projects.title">Проекты — Dysmas Ehitus OÜ</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo logo--text" href="index.html">Dysmas Ehitus OÜ</a>
+      <nav class="site-nav" aria-label="Главная навигация">
+        <a href="index.html" data-i18n="nav.home">Главная</a>
+        <a href="about.html" data-i18n="nav.about">О нас</a>
+        <a href="services.html" data-i18n="nav.services">Услуги</a>
+        <a href="projects.html" data-i18n="nav.projects">Проекты</a>
+        <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+      </nav>
+      <div class="lang-switch" role="tablist" aria-label="Выбор языка">
+        <button data-lang="et">EST</button>
+        <button data-lang="ru" class="active">RUS</button>
+        <button data-lang="en">ENG</button>
+      </div>
+      <button class="nav-toggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1 data-i18n="page.projects.title">Проекты</h1>
+        <p data-i18n="page.projects.lead">Галерея выполненных работ и описание проектов.</p>
+      </div>
+    </section>
+
+    <!-- Projects preview -->
+    <section class="projects container">
+      <div class="grid projects-grid">
+        <article class="project-card">
+          <div class="large-thumb" style="background-image:url('assets/images/project1.jpg')" aria-hidden="true"></div>
+          <div class="project-body">
+            <h3 data-i18n="projects.p1.title">Реконструкция жилого дома</h3>
+            <p data-i18n="projects.p1.lead">Полная реконструкция: замена коммуникаций, утепление фасада, новая кровля и внутренняя отделка.</p>
+            <p class="meta" data-i18n="projects.p1.meta">Таллинн — 2024</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="large-thumb" style="background-image:url('assets/images/project2.jpg')" aria-hidden="true"></div>
+          <div class="project-body">
+            <h3 data-i18n="projects.p2.title">Ремонт квартиры</h3>
+            <p data-i18n="projects.p2.lead">Дизайнерская отделка, демонтаж перегородок, новая сантехника и плитка.</p>
+            <p class="meta" data-i18n="projects.p2.meta">Тарту — 2023</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="large-thumb" style="background-image:url('assets/images/project3.jpg')" aria-hidden="true"></div>
+          <div class="project-body">
+            <h3 data-i18n="projects.p3.title">Фундамент и терраса</h3>
+            <p data-i18n="projects.p3.lead">Заливка фундамента, армирование и монтаж террасы из термодерева.</p>
+            <p class="meta" data-i18n="projects.p3.meta">Харьюмаа — 2024</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Gallery: place your photos here. Expected filenames: gallery1.jpg .. gallery6.jpg -->
+    <section class="projects-gallery container">
+      <h2 class="section-title" data-i18n="projects.gallery.title">Фотогалерея</h2>
+      <p class="container" style="max-width:900px;margin:0 auto 24px;text-align:center;color:var(--muted);">Ниже — реальные фотографии выполненных работ. Положите файлы в assets/images/ с именами gallery1.jpg … gallery6.jpg.</p>
+      <div class="grid projects-grid" style="grid-template-columns:repeat(3,1fr);gap:18px;">
+        <figure class="gallery-item" style="background-image:url('assets/images/gallery1.jpg');height:220px;background-size:cover;background-position:center;border-radius:12px;box-shadow:var(--shadow-sm);"></figure>
+        <figure class="gallery-item" style="background-image:url('assets/images/gallery2.jpg');height:220px;background-size:cover;background-position:center;border-radius:12px;box-shadow:var(--shadow-sm);"></figure>
+        <figure class="gallery-item" style="background-image:url('assets/images/gallery3.jpg');height:220px;background-size:cover;background-position:center;border-radius:12px;box-shadow:var(--shadow-sm);"></figure>
+        <figure class="gallery-item" style="background-image:url('assets/images/gallery4.jpg');height:220px;background-size:cover;background-position:center;border-radius:12px;box-shadow:var(--shadow-sm);"></figure>
+        <figure class="gallery-item" style="background-image:url('assets/images/gallery5.jpg');height:220px;background-size:cover;background-position:center;border-radius:12px;box-shadow:var(--shadow-sm);"></figure>
+        <figure class="gallery-item" style="background-image:url('assets/images/gallery6.jpg');height:220px;background-size:cover;background-position:center;border-radius:12px;box-shadow:var(--shadow-sm);"></figure>
+      </div>
+      <p style="text-align:center;margin-top:14px;color:var(--muted);">Клик по фото можно подключить для открытия в модальном окне (могу добавить JS если нужно).</p>
+    </section>
+
+    <!-- Testimonials: add reviews from hange.ee. Expected files: avatar1.jpg..avatar3.jpg -->
+    <section class="testimonials container" style="padding-top:40px;padding-bottom:80px;">
+      <h2 class="section-title" data-i18n="projects.testimonials.title">Отзывы клиентов</h2>
+      <p style="text-align:center;max-width:900px;margin:0 auto 28px;color:var(--muted);">Ниже — отзывы с платформы закупок. Положите файлы avatar1.jpg, avatar2.jpg, avatar3.jpg в папку assets/images/ и замените тексты отзывов по необходимости.</p>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:20px;">
+        <blockquote class="testimonial-card" style="background:#fff;padding:20px;border-radius:12px;box-shadow:var(--shadow-sm);">
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:10px;">
+            <img src="assets/images/avatar1.jpg" alt="avatar" style="width:56px;height:56px;border-radius:50%;object-fit:cover;" />
+            <div>
+              <strong>Martin</strong>
+              <div style="font-size:0.9rem;color:var(--muted);">Клиент</div>
+            </div>
+          </div>
+          <p style="margin:0;color:var(--text);">Отличная работа по реконструкции, выполнено качественно и в срок. Рекомендую Dysmas Ehitus.</p>
+        </blockquote>
+
+n        <blockquote class="testimonial-card" style="background:#fff;padding:20px;border-radius:12px;box-shadow:var(--shadow-sm);">
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:10px;">
+            <img src="assets/images/avatar2.jpg" alt="avatar" style="width:56px;height:56px;border-radius:50%;object-fit:cover;" />
+            <div>
+              <strong>Anna</strong>
+              <div style="font-size:0.9rem;color:var(--muted);">Частный заказчик</div>
+            </div>
+          </div>
+          <p style="margin:0;color:var(--text);">Быстро связались, провели оценку и сделали всё аккуратно. Приятно работать с профессионалами.</p>
+        </blockquote>
+
+n        <blockquote class="testimonial-card" style="background:#fff;padding:20px;border-radius:12px;box-shadow:var(--shadow-sm);">
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:10px;">
+            <img src="assets/images/avatar3.jpg" alt="avatar" style="width:56px;height:56px;border-radius:50%;object-fit:cover;" />
+            <div>
+              <strong>OÜ Partner</strong>
+              <div style="font-size:0.9rem;color:var(--muted);">Заказчик</div>
+            </div>
+          </div>
+          <p style="margin:0;color:var(--text);">Профессиональный подрядчик, с которым удобно сотрудничать на больших объектах.</p>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contacts">
+        <h3 data-i18n="footer.company">Dysmas Ehitus OÜ</h3>
+        <p data-i18n="footer.address">Адрес: Mahtra 2-15 Tallinn, 13811</p>
+        <p data-i18n="footer.phone">Martin: <a href="tel:+37255908490">55908490</a></p>
+        <p data-i18n="footer.email">Email: <a href="mailto:dismasehitus@gmail.com">dismasehitus@gmail.com</a></p>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html" data-i18n="nav.home">Главная</a>
+        <a href="about.html" data-i18n="nav.about">О нас</a>
+        <a href="services.html" data-i18n="nav.services">Услуги</a>
+        <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year-4"></span> Dysmas Ehitus OÜ</div>
+  </footer>
+</body>
+</html>
